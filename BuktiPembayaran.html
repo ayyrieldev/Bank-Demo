@@ -1,0 +1,653 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bank Digital Profesional - Pembayaran Berhasil</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              error: "#ba1a1a",
+              "inverse-surface": "#2c3134",
+              "secondary-container": "#dfe0e0",
+              "on-surface-variant": "#44474d",
+              secondary: "#5d5f5f",
+              "tertiary-fixed-dim": "#e7bf99",
+              "surface-container-low": "#f0f4f8",
+              "surface-tint": "#515f78",
+              "tertiary-container": "#2b1701",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#171c1f",
+              "on-secondary-fixed-variant": "#454747",
+              "on-primary-fixed-variant": "#39475f",
+              "on-error": "#ffffff",
+              "primary-fixed": "#d6e3ff",
+              "on-primary": "#ffffff",
+              "inverse-primary": "#b9c7e4",
+              "surface-bright": "#f6fafe",
+              "on-secondary-container": "#616363",
+              background: "#f6fafe",
+              primary: "#000000",
+              "on-secondary": "#ffffff",
+              "surface-container": "#eaeef2",
+              "tertiary-fixed": "#ffdcbd",
+              "on-primary-container": "#76849f",
+              "secondary-fixed": "#e2e2e2",
+              "on-tertiary-fixed-variant": "#5d4124",
+              "secondary-fixed-dim": "#c6c6c7",
+              "on-tertiary-fixed": "#2b1701",
+              "primary-fixed-dim": "#b9c7e4",
+              "outline-variant": "#c5c6cd",
+              "on-tertiary": "#ffffff",
+              "inverse-on-surface": "#edf1f5",
+              "on-error-container": "#93000a",
+              "error-container": "#ffdad6",
+              tertiary: "#000000",
+              "surface-variant": "#dfe3e7",
+              "on-tertiary-container": "#9f7d5b",
+              "surface-dim": "#d6dade",
+              "surface-container-highest": "#dfe3e7",
+              "on-secondary-fixed": "#1a1c1c",
+              "on-background": "#171c1f",
+              "surface-container-high": "#e4e9ed",
+              "on-primary-fixed": "#0d1c32",
+              surface: "#f6fafe",
+              "primary-container": "#0d1c32",
+              outline: "#75777e",
+              success: "#198754",
+              "success-container": "#d1e7dd",
+              "on-success-container": "#0f5132",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-lg": "24px",
+              "stack-sm": "4px",
+              "container-margin-mobile": "20px",
+              base: "8px",
+              "stack-md": "12px",
+              "section-gap": "64px",
+              "container-margin-desktop": "48px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "label-md": ["Inter"],
+              "headline-md": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+              "body-md": ["Inter"],
+              "display-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg": ["Inter"],
+              "body-lg": ["Inter"],
+            },
+            fontSize: {
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg-mobile": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .animate-fade-in {
+        animation: fadeIn 0.5s ease-out forwards;
+      }
+      .animate-slide-up {
+        animation: slideUp 0.6s ease-out forwards;
+      }
+      .animate-scale-in {
+        animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      @keyframes scaleIn {
+        from {
+          opacity: 0;
+          transform: scale(0.8);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+
+      .step-container {
+        display: none;
+      }
+      .step-container.active {
+        display: block;
+      }
+
+      .pin-input {
+        width: 48px;
+        height: 56px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: 600;
+        border: 1px solid #c5c6cd;
+        border-radius: 8px;
+        background: #ffffff;
+        transition: all 0.2s;
+      }
+      .pin-input:focus {
+        outline: none;
+        border-color: #0d1c32;
+        box-shadow: 0 0 0 2px rgba(13, 28, 50, 0.1);
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-background font-body-md min-h-screen flex flex-col items-center justify-center"
+  >
+    <!-- Mobile Container (Max Width to simulate mobile app on desktop) -->
+    <div
+      class="w-full max-w-[480px] min-h-screen bg-surface-container-low relative shadow-2xl flex flex-col overflow-hidden"
+    >
+      <!-- Step 1: Confirmation Panel -->
+      <div
+        class="step-container active flex flex-col h-full animate-fade-in"
+        id="step1"
+      >
+        <!-- Top App Bar (Suppress default nav for transactional flow) -->
+        <header
+          class="flex justify-between items-center w-full px-container-margin-mobile py-stack-md bg-background sticky top-0 z-10"
+        >
+          <button
+            class="text-primary hover:bg-surface-container transition-colors rounded-full p-2 flex items-center justify-center"
+            onclick="window.location.href = 'DetailTagihan.html'"
+            type="button"
+          >
+            <span class="material-symbols-outlined" data-icon="close"
+              >close</span
+            >
+          </button>
+          <h1 class="font-headline-md text-[20px] font-bold text-primary">
+            Konfirmasi Pembayaran
+          </h1>
+          <div class="w-10"></div>
+          <!-- Spacer -->
+        </header>
+        <main
+          class="flex-1 px-container-margin-mobile py-stack-lg overflow-y-auto pb-32"
+        >
+          <!-- Bill Details Card -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] p-stack-lg mb-stack-lg animate-slide-up"
+          >
+            <div
+              class="flex items-center gap-stack-md mb-stack-lg pb-stack-md border-b border-outline-variant"
+            >
+              <div
+                class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center"
+              >
+                <span
+                  class="material-symbols-outlined text-primary text-2xl"
+                  data-icon="receipt_long"
+                  >receipt_long</span
+                >
+              </div>
+              <div>
+                <h2 class="font-headline-md text-[18px] text-primary">
+                  Tagihan Listrik PLN
+                </h2>
+                <p class="font-label-md text-on-surface-variant">
+                  ID Pelanggan: 123456789012
+                </p>
+              </div>
+            </div>
+            <div class="space-y-stack-md">
+              <div class="flex justify-between">
+                <span class="font-body-md text-on-surface-variant"
+                  >Nama Pelanggan</span
+                >
+                <span class="font-label-md text-on-surface">Budi Santoso</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="font-body-md text-on-surface-variant"
+                  >Periode</span
+                >
+                <span class="font-label-md text-on-surface">Oktober 2024</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="font-body-md text-on-surface-variant"
+                  >Nominal Tagihan</span
+                >
+                <span class="font-label-md text-on-surface">Rp 247.500</span>
+              </div>
+              <div class="flex justify-between">
+                <span class="font-body-md text-on-surface-variant"
+                  >Biaya Admin</span
+                >
+                <span class="font-label-md text-on-surface">Rp 2.500</span>
+              </div>
+            </div>
+            <div
+              class="mt-stack-lg pt-stack-md border-t border-outline-variant flex justify-between items-center"
+            >
+              <span class="font-headline-md text-[18px] text-on-surface"
+                >Total Pembayaran</span
+              >
+              <span class="font-headline-md text-[20px] text-primary"
+                >Rp 250.000</span
+              >
+            </div>
+          </div>
+          <!-- Source Account Card -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] p-stack-lg mb-stack-lg animate-slide-up"
+            style="animation-delay: 0.1s"
+          >
+            <h3 class="font-label-md text-on-surface-variant mb-stack-md">
+              Sumber Dana
+            </h3>
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-stack-md">
+                <div
+                  class="w-10 h-10 rounded bg-primary-container flex items-center justify-center"
+                >
+                  <span
+                    class="material-symbols-outlined text-on-primary-container"
+                    data-icon="account_balance_wallet"
+                    >account_balance_wallet</span
+                  >
+                </div>
+                <div>
+                  <p class="font-label-md text-on-surface">Tabungan Utama</p>
+                  <p class="font-body-md text-on-surface-variant text-sm">
+                    **** 4567
+                  </p>
+                </div>
+              </div>
+              <span class="font-label-md text-primary">Rp 5.250.000</span>
+            </div>
+          </div>
+          <!-- PIN Input Section -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] p-stack-lg text-center animate-slide-up"
+            style="animation-delay: 0.2s"
+          >
+            <h3 class="font-headline-md text-[18px] text-on-surface mb-2">
+              Masukkan PIN Transaksi
+            </h3>
+            <p class="font-body-md text-on-surface-variant mb-stack-lg">
+              Silakan masukkan 6 digit PIN Anda untuk mengonfirmasi pembayaran
+              ini.
+            </p>
+            <div class="flex justify-center gap-2 mb-stack-lg">
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="moveToNext(this, event)"
+                type="password"
+              />
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="moveToNext(this, event)"
+                type="password"
+              />
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="moveToNext(this, event)"
+                type="password"
+              />
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="moveToNext(this, event)"
+                type="password"
+              />
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="moveToNext(this, event)"
+                type="password"
+              />
+              <input
+                class="pin-input"
+                maxlength="1"
+                onkeyup="submitPin(this, event)"
+                type="password"
+              />
+            </div>
+            <button class="font-label-md text-primary underline">
+              Lupa PIN?
+            </button>
+          </div>
+        </main>
+        <!-- Sticky Bottom Action (Disabled initially) -->
+        <div
+          class="absolute bottom-0 left-0 w-full bg-surface-container-lowest p-container-margin-mobile border-t border-outline-variant shadow-[0px_-4px_20px_rgba(10,25,47,0.05)] z-20"
+        >
+          <button
+            class="w-full bg-surface-variant text-on-surface-variant font-label-md py-3 rounded-lg flex justify-center items-center gap-2 cursor-not-allowed transition-colors"
+            disabled=""
+            id="btnBayar"
+          >
+            <span class="material-symbols-outlined" data-icon="lock">lock</span>
+            Konfirmasi Pembayaran
+          </button>
+        </div>
+      </div>
+      <!-- Step 2: Success Receipt -->
+      <div
+        class="step-container h-full flex flex-col bg-surface-container-lowest"
+        id="step2"
+      >
+        <main class="flex-1 overflow-y-auto pb-32">
+          <!-- Success Header -->
+          <div
+            class="bg-primary text-on-primary py-12 px-container-margin-mobile flex flex-col items-center text-center relative overflow-hidden rounded-b-[2rem]"
+          >
+            <!-- Abstract Background Pattern -->
+            <div
+              class="absolute inset-0 opacity-10"
+              style="
+                background-image: radial-gradient(
+                  circle at 2px 2px,
+                  white 1px,
+                  transparent 0
+                );
+                background-size: 24px 24px;
+              "
+            ></div>
+            <div
+              class="w-20 h-20 bg-on-primary rounded-full flex items-center justify-center mb-stack-md shadow-lg animate-scale-in relative z-10"
+            >
+              <span
+                class="material-symbols-outlined text-primary text-5xl font-bold"
+                data-icon="check"
+                data-weight="fill"
+                >check</span
+              >
+            </div>
+            <h1
+              class="font-headline-lg-mobile text-on-primary mb-1 relative z-10 animate-slide-up"
+              style="animation-delay: 0.1s"
+            >
+              Pembayaran Berhasil
+            </h1>
+            <p
+              class="font-body-md text-inverse-primary relative z-10 animate-slide-up"
+              style="animation-delay: 0.2s"
+            >
+              Rp 250.000
+            </p>
+          </div>
+          <!-- Receipt Details -->
+          <div
+            class="px-container-margin-mobile py-stack-lg -mt-6 relative z-20 animate-slide-up"
+            style="animation-delay: 0.3s"
+          >
+            <div
+              class="bg-surface-container-lowest rounded-xl shadow-xl p-stack-lg border border-surface-variant"
+            >
+              <div
+                class="text-center mb-stack-lg pb-stack-md border-b border-dashed border-outline-variant"
+              >
+                <p
+                  class="font-label-sm text-on-surface-variant uppercase tracking-wider mb-1"
+                >
+                  Tagihan Listrik PLN
+                </p>
+                <p class="font-headline-md text-[18px] text-on-surface">
+                  Budi Santoso
+                </p>
+              </div>
+              <div class="space-y-stack-md">
+                <div class="flex justify-between items-start">
+                  <span class="font-body-md text-on-surface-variant"
+                    >Tanggal Waktu</span
+                  >
+                  <span class="font-label-md text-on-surface text-right"
+                    >24 Okt 2024<br /><span
+                      class="text-sm font-normal text-on-surface-variant"
+                      >14:32:45 WIB</span
+                    ></span
+                  >
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-body-md text-on-surface-variant"
+                    >No. Referensi</span
+                  >
+                  <div class="flex items-center gap-2">
+                    <span class="font-label-md text-on-surface"
+                      >TRX-PAY-8829</span
+                    >
+                    <button
+                      class="text-primary hover:bg-surface-variant p-1 rounded"
+                    >
+                      <span
+                        class="material-symbols-outlined text-sm"
+                        data-icon="content_copy"
+                        >content_copy</span
+                      >
+                    </button>
+                  </div>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-body-md text-on-surface-variant"
+                    >ID Pelanggan</span
+                  >
+                  <span class="font-label-md text-on-surface"
+                    >123456789012</span
+                  >
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-body-md text-on-surface-variant"
+                    >Sumber Dana</span
+                  >
+                  <span class="font-label-md text-on-surface"
+                    >Tabungan Utama</span
+                  >
+                </div>
+              </div>
+              <div
+                class="mt-stack-lg pt-stack-md border-t border-dashed border-outline-variant space-y-2"
+              >
+                <div class="flex justify-between items-center">
+                  <span class="font-body-md text-on-surface-variant"
+                    >Nominal</span
+                  >
+                  <span class="font-label-md text-on-surface">Rp 247.500</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <span class="font-body-md text-on-surface-variant"
+                    >Biaya Admin</span
+                  >
+                  <span class="font-label-md text-on-surface">Rp 2.500</span>
+                </div>
+                <div class="flex justify-between items-center pt-2">
+                  <span class="font-headline-md text-[16px] text-on-surface"
+                    >Total</span
+                  >
+                  <span class="font-headline-md text-[16px] text-on-surface"
+                    >Rp 250.000</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </main>
+        <!-- Bottom Actions -->
+        <div
+          class="absolute bottom-0 left-0 w-full bg-surface-container-lowest p-container-margin-mobile border-t border-outline-variant z-20 animate-slide-up"
+          style="animation-delay: 0.4s"
+        >
+          <div class="flex gap-stack-md mb-stack-md">
+            <button
+              class="flex-1 border border-primary text-primary font-label-md py-3 rounded-lg flex justify-center items-center gap-2 hover:bg-surface-container transition-colors"
+              type="button"
+            >
+              <span class="material-symbols-outlined" data-icon="download"
+                >download</span
+              >
+              Unduh Bukti
+            </button>
+            <button
+              class="flex-1 border border-primary text-primary font-label-md py-3 rounded-lg flex justify-center items-center gap-2 hover:bg-surface-container transition-colors"
+              onclick="window.location.href = 'FiturBayar.html'"
+              type="button"
+            >
+              <span class="material-symbols-outlined" data-icon="replay"
+                >replay</span
+              >
+              Bayar Lagi
+            </button>
+          </div>
+          <button
+            class="w-full bg-primary text-on-primary font-label-md py-3 rounded-lg flex justify-center items-center gap-2 hover:bg-opacity-90 transition-colors shadow-lg"
+            onclick="window.location.href = 'Dashboard.html'"
+            type="button"
+          >
+            Kembali ke Dashboard
+          </button>
+        </div>
+      </div>
+    </div>
+    <script>
+      function moveToNext(input, event) {
+        if (input.value.length === 1) {
+          const next = input.nextElementSibling;
+          if (next && next.tagName === "INPUT") {
+            next.focus();
+          }
+        } else if (event.key === "Backspace") {
+          const prev = input.previousElementSibling;
+          if (prev && prev.tagName === "INPUT") {
+            prev.focus();
+          }
+        }
+        checkPinComplete();
+      }
+
+      function submitPin(input, event) {
+        if (event.key === "Backspace" && input.value.length === 0) {
+          const prev = input.previousElementSibling;
+          if (prev && prev.tagName === "INPUT") {
+            prev.focus();
+          }
+        }
+        checkPinComplete();
+      }
+
+      function checkPinComplete() {
+        const inputs = document.querySelectorAll(".pin-input");
+        let isComplete = true;
+        inputs.forEach((input) => {
+          if (input.value.length === 0) isComplete = false;
+        });
+
+        const btnBayar = document.getElementById("btnBayar");
+        if (isComplete) {
+          btnBayar.disabled = false;
+          btnBayar.className =
+            "w-full bg-primary text-on-primary font-label-md py-3 rounded-lg flex justify-center items-center gap-2 transition-colors hover:bg-opacity-90 shadow-lg";
+          btnBayar.onclick = simulatePayment;
+          btnBayar.innerHTML = "Bayar Sekarang";
+        } else {
+          btnBayar.disabled = true;
+          btnBayar.className =
+            "w-full bg-surface-variant text-on-surface-variant font-label-md py-3 rounded-lg flex justify-center items-center gap-2 cursor-not-allowed transition-colors";
+          btnBayar.innerHTML = `<span class="material-symbols-outlined" data-icon="lock">lock</span> Konfirmasi Pembayaran`;
+          btnBayar.onclick = null;
+        }
+      }
+
+      function simulatePayment() {
+        const btnBayar = document.getElementById("btnBayar");
+        btnBayar.innerHTML = `<span class="material-symbols-outlined animate-spin" data-icon="sync">sync</span> Memproses...`;
+        btnBayar.disabled = true;
+
+        setTimeout(() => {
+          document.getElementById("step1").classList.remove("active");
+          document.getElementById("step2").classList.add("active");
+        }, 1500);
+      }
+    </script>
+    <script src="app.js"></script>
+  </body>
+</html>

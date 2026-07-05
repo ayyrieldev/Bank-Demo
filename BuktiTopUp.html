@@ -1,0 +1,355 @@
+<!doctype html>
+
+<html class="light" lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bukti Top Up Berhasil - Bank Digital Profesional</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#000000",
+              "on-secondary-container": "#616363",
+              "on-primary": "#ffffff",
+              "on-error-container": "#93000a",
+              "primary-container": "#0d1c32",
+              "secondary-fixed": "#e2e2e2",
+              "on-background": "#171c1f",
+              surface: "#f6fafe",
+              secondary: "#5d5f5f",
+              "on-primary-container": "#76849f",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#39475f",
+              background: "#f6fafe",
+              outline: "#75777e",
+              "surface-container": "#eaeef2",
+              "secondary-container": "#dfe0e0",
+              "surface-container-highest": "#dfe3e7",
+              "surface-container-high": "#e4e9ed",
+              "inverse-primary": "#b9c7e4",
+              "on-tertiary-container": "#9f7d5b",
+              "surface-container-low": "#f0f4f8",
+              "on-tertiary-fixed-variant": "#5d4124",
+              "on-surface-variant": "#44474d",
+              "on-tertiary": "#ffffff",
+              "on-tertiary-fixed": "#2b1701",
+              "on-primary-fixed": "#0d1c32",
+              "outline-variant": "#c5c6cd",
+              "tertiary-fixed": "#ffdcbd",
+              "primary-fixed": "#d6e3ff",
+              "on-secondary": "#ffffff",
+              "inverse-surface": "#2c3134",
+              error: "#ba1a1a",
+              "surface-tint": "#515f78",
+              "error-container": "#ffdad6",
+              "tertiary-fixed-dim": "#e7bf99",
+              "secondary-fixed-dim": "#c6c6c7",
+              "on-surface": "#171c1f",
+              tertiary: "#000000",
+              "primary-fixed-dim": "#b9c7e4",
+              "on-secondary-fixed-variant": "#454747",
+              "surface-bright": "#f6fafe",
+              "tertiary-container": "#2b1701",
+              "surface-variant": "#dfe3e7",
+              "inverse-on-surface": "#edf1f5",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed": "#1a1c1c",
+              "surface-dim": "#d6dade",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-md": "12px",
+              "container-margin-mobile": "20px",
+              "stack-lg": "24px",
+              "section-gap": "64px",
+              base: "8px",
+              gutter: "24px",
+              "stack-sm": "4px",
+              "container-margin-desktop": "48px",
+            },
+            fontFamily: {
+              "display-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "label-md": ["Inter"],
+              "headline-lg": ["Inter"],
+              "body-md": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+            },
+            fontSize: {
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-lg-mobile": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .material-symbols-outlined[data-weight="fill"] {
+        font-variation-settings: "FILL" 1;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-surface font-body-md antialiased flex flex-col min-h-screen"
+  >
+    <!-- TopAppBar (Suppressed per logic: Transactional/Success splash screen) -->
+    <!-- NavigationDrawer (Suppressed per logic: Transactional/Success splash screen) -->
+    <main
+      class="flex-grow flex flex-col items-center justify-center py-section-gap px-container-margin-mobile md:px-container-margin-desktop"
+    >
+      <!-- Success Container -->
+      <div
+        class="w-full max-w-[500px] bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] overflow-hidden"
+      >
+        <!-- Header Section: Success Icon & Title -->
+        <div
+          class="bg-primary-container px-stack-lg py-section-gap flex flex-col items-center text-center relative overflow-hidden"
+        >
+          <!-- Abstract decorative element -->
+          <div
+            class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"
+          ></div>
+          <div
+            class="w-24 h-24 bg-surface-container-lowest rounded-full flex items-center justify-center mb-stack-lg shadow-lg relative z-10"
+          >
+            <span
+              class="material-symbols-outlined text-display-lg text-primary"
+              data-icon="check_circle"
+              data-weight="fill"
+              >check_circle</span
+            >
+          </div>
+          <h1
+            class="font-headline-lg text-headline-lg md:font-headline-lg text-on-primary-container relative z-10 mb-stack-sm"
+          >
+            Top Up Berhasil
+          </h1>
+          <p
+            class="font-body-lg text-body-lg text-on-primary-container opacity-80 relative z-10"
+          >
+            Total Rp 501.500
+          </p>
+        </div>
+        <!-- Details Section -->
+        <div class="p-stack-lg">
+          <div class="flex flex-col gap-stack-md">
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Tanggal/Waktu</span
+              >
+              <span
+                class="font-label-md text-label-md text-on-surface text-right"
+                >24 Okt 2024, 14:30 WIB</span
+              >
+            </div>
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Nomor Referensi</span
+              >
+              <span
+                class="font-label-md text-label-md text-on-surface text-right uppercase"
+                >TRX-992817364</span
+              >
+            </div>
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Layanan</span
+              >
+              <div class="flex items-center gap-2">
+                <span
+                  class="material-symbols-outlined text-primary text-xl"
+                  data-icon="account_balance_wallet"
+                  >account_balance_wallet</span
+                >
+                <span
+                  class="font-label-md text-label-md text-on-surface text-right"
+                  >DANA</span
+                >
+              </div>
+            </div>
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Nomor Tujuan</span
+              >
+              <span
+                class="font-label-md text-label-md text-on-surface text-right"
+                >0812-3456-7890</span
+              >
+            </div>
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Nominal</span
+              >
+              <span
+                class="font-label-md text-label-md text-on-surface text-right"
+                >Rp 500.000</span
+              >
+            </div>
+            <!-- Detail Row -->
+            <div
+              class="flex justify-between items-center py-stack-sm border-b border-surface-container"
+            >
+              <span class="font-body-md text-body-md text-on-surface-variant"
+                >Biaya Admin</span
+              >
+              <span
+                class="font-label-md text-label-md text-on-surface text-right"
+                >Rp 1.500</span
+              >
+            </div>
+            <!-- Total Row -->
+            <div
+              class="flex justify-between items-center py-stack-md mt-stack-sm bg-surface-container-low px-stack-md rounded-lg"
+            >
+              <span class="font-headline-md text-headline-md text-on-surface"
+                >Total Pembayaran</span
+              >
+              <span class="font-headline-md text-headline-md text-primary"
+                >Rp 501.500</span
+              >
+            </div>
+          </div>
+          <!-- Action Buttons -->
+          <div class="mt-section-gap flex flex-col gap-stack-md">
+            <button
+              class="w-full flex items-center justify-center gap-2 py-3 px-4 bg-surface-container-lowest border border-outline text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container hover:border-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+            >
+              <span
+                class="material-symbols-outlined text-lg"
+                data-icon="download"
+                >download</span
+              >
+              Unduh Bukti
+            </button>
+            <div class="flex flex-col md:flex-row gap-stack-md mt-stack-sm">
+              <button
+                class="flex-1 py-3 px-4 bg-surface-container border border-transparent text-on-surface font-label-md text-label-md rounded-lg hover:bg-surface-container-high transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+                onclick="window.location.href = 'FiturTopUp.html'"
+                type="button"
+              >
+                Top Up Lagi
+              </button>
+              <button
+                class="flex-1 py-3 px-4 bg-primary text-on-primary font-label-md text-label-md rounded-lg hover:opacity-90 transition-opacity shadow-md focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+                onclick="window.location.href = 'Dashboard.html'"
+                type="button"
+              >
+                Kembali ke Dashboard
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- BottomNavBar (Suppressed per logic: Transactional/Success splash screen) -->
+    <!-- Footer -->
+    <footer
+      class="w-full mt-section-gap bg-surface-container-highest border-t border-outline-variant flex flex-col items-center gap-stack-md py-stack-lg px-container-margin-mobile text-center"
+    >
+      <p class="font-body-md text-body-md text-on-surface-variant">
+        © 2024 Bank Digital Profesional. Aman &amp; Terpercaya.
+      </p>
+      <div class="flex gap-stack-lg">
+        <a
+          class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors focus:outline-none ring-2 ring-transparent focus:ring-primary"
+          href="Dashboard.html"
+          >Privasi</a
+        >
+        <a
+          class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors focus:outline-none ring-2 ring-transparent focus:ring-primary"
+          href="Dashboard.html"
+          >Syarat &amp; Ketentuan</a
+        >
+        <a
+          class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors focus:outline-none ring-2 ring-transparent focus:ring-primary"
+          href="Dashboard.html"
+          >Kontak</a
+        >
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

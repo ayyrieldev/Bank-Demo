@@ -1,0 +1,352 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Konfirmasi Transfer - Bank Digital Profesional</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#2b1701",
+              "surface-container-low": "#f0f4f8",
+              "surface-dim": "#d6dade",
+              "primary-fixed-dim": "#b9c7e4",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-fixed-variant": "#39475f",
+              error: "#ba1a1a",
+              "secondary-fixed": "#e2e2e2",
+              primary: "#000000",
+              "tertiary-fixed": "#ffdcbd",
+              "surface-container": "#eaeef2",
+              "on-surface": "#171c1f",
+              "on-secondary": "#ffffff",
+              surface: "#f6fafe",
+              "on-tertiary-fixed-variant": "#5d4124",
+              "tertiary-fixed-dim": "#e7bf99",
+              "surface-variant": "#dfe3e7",
+              "secondary-fixed-dim": "#c6c6c7",
+              "inverse-on-surface": "#edf1f5",
+              "on-primary-fixed": "#0d1c32",
+              "on-background": "#171c1f",
+              "on-secondary-fixed-variant": "#454747",
+              "surface-container-high": "#e4e9ed",
+              "surface-bright": "#f6fafe",
+              "on-error-container": "#93000a",
+              "primary-container": "#0d1c32",
+              "on-secondary-container": "#616363",
+              secondary: "#5d5f5f",
+              "inverse-primary": "#b9c7e4",
+              "on-primary-container": "#76849f",
+              "surface-tint": "#515f78",
+              "secondary-container": "#dfe0e0",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#2b1701",
+              "on-tertiary-container": "#9f7d5b",
+              outline: "#75777e",
+              "on-surface-variant": "#44474d",
+              "on-error": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#dfe3e7",
+              "inverse-surface": "#2c3134",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "outline-variant": "#c5c6cd",
+              "on-secondary-fixed": "#1a1c1c",
+              background: "#f6fafe",
+              tertiary: "#000000",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-md": "12px",
+              "stack-lg": "24px",
+              base: "8px",
+              "stack-sm": "4px",
+              "section-gap": "64px",
+              "container-margin-desktop": "48px",
+              "container-margin-mobile": "20px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "body-lg": ["Inter"],
+              "headline-md": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+              "body-md": ["Inter"],
+              "label-sm": ["Inter"],
+              "display-lg": ["Inter"],
+              "headline-lg": ["Inter"],
+              "label-md": ["Inter"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg-mobile": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-surface-variant relative min-h-screen flex items-end sm:items-center justify-center p-0 sm:p-4"
+  >
+    <!-- Transparant Dark Overlay Backdrop -->
+    <div class="fixed inset-0 bg-primary/40 backdrop-blur-sm z-0"></div>
+    <!-- Main Confirmation Card Modal -->
+    <main
+      class="w-full max-w-md bg-surface-container-lowest rounded-t-xl sm:rounded-xl shadow-[0px_4px_40px_rgba(10,25,47,0.15)] relative z-10 flex flex-col overflow-hidden animate-[slideUp_0.3s_ease-out]"
+    >
+      <!-- Header -->
+      <header
+        class="px-container-margin-mobile py-stack-md flex items-center justify-between border-b border-surface-variant"
+      >
+        <h1 class="font-headline-md text-headline-md text-on-surface">
+          Konfirmasi Transfer
+        </h1>
+        <button
+          aria-label="Close"
+          class="text-on-surface-variant hover:text-on-surface transition-colors p-2"
+          onclick="window.location.href = 'Transfer.html'"
+          type="button"
+        >
+          <span
+            class="material-symbols-outlined"
+            style="font-variation-settings: &quot;FILL&quot; 0"
+            >close</span
+          >
+        </button>
+      </header>
+      <!-- Content Body -->
+      <div
+        class="px-container-margin-mobile py-stack-lg flex flex-col gap-stack-lg flex-grow overflow-y-auto"
+      >
+        <!-- Amount Section Highlighting -->
+        <div
+          class="flex flex-col items-center text-center pb-stack-md border-b border-surface-variant"
+        >
+          <span
+            class="font-label-md text-label-md text-on-surface-variant mb-stack-sm"
+            >Total Transfer</span
+          >
+          <span
+            class="font-headline-lg-mobile text-headline-lg-mobile text-primary"
+            >Rp 500.000</span
+          >
+        </div>
+        <!-- Transfer Details List -->
+        <ul class="flex flex-col gap-stack-md">
+          <!-- Recipient Info (Prominent) -->
+          <li
+            class="flex items-center gap-stack-md bg-surface-container-low p-stack-md rounded-lg"
+          >
+            <div
+              class="w-12 h-12 rounded-full bg-primary-fixed-dim text-on-primary-fixed-variant flex items-center justify-center flex-shrink-0"
+            >
+              <span
+                class="material-symbols-outlined"
+                style="font-variation-settings: &quot;FILL&quot; 1"
+                >person</span
+              >
+            </div>
+            <div class="flex flex-col">
+              <span class="font-label-sm text-label-sm text-on-surface-variant"
+                >Penerima</span
+              >
+              <span
+                class="font-body-md text-body-md font-semibold text-on-surface"
+                >Budi Santoso</span
+              >
+              <span class="font-label-md text-label-md text-on-surface-variant"
+                >1234 5678 8901 • Bank Digital Profesional</span
+              >
+            </div>
+          </li>
+          <!-- Source Info -->
+          <li class="flex justify-between items-start py-2">
+            <span class="font-label-md text-label-md text-on-surface-variant"
+              >Sumber Dana</span
+            >
+            <div class="text-right flex flex-col">
+              <span
+                class="font-body-md text-body-md font-medium text-on-surface"
+                >Tabungan Digital</span
+              >
+              <span class="font-label-sm text-label-sm text-on-surface-variant"
+                >****9012</span
+              >
+            </div>
+          </li>
+          <hr class="border-surface-variant" />
+          <!-- Fee Details -->
+          <li class="flex justify-between items-center py-2">
+            <span class="font-label-md text-label-md text-on-surface-variant"
+              >Nominal</span
+            >
+            <span class="font-body-md text-body-md text-on-surface"
+              >Rp 500.000</span
+            >
+          </li>
+          <li class="flex justify-between items-center py-2">
+            <span class="font-label-md text-label-md text-on-surface-variant"
+              >Biaya Admin</span
+            >
+            <span class="font-body-md text-body-md text-primary font-medium"
+              >Gratis</span
+            >
+          </li>
+        </ul>
+        <!-- PIN Input Section -->
+        <div class="flex flex-col items-center gap-stack-md pt-stack-md">
+          <label
+            class="font-label-md text-label-md text-on-surface-variant"
+            for="pin-input"
+            >Masukkan PIN Transaksi</label
+          >
+          <!-- Faux PIN Dots Display -->
+          <div aria-hidden="true" class="flex gap-4">
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+            <div
+              class="w-4 h-4 rounded-full border-2 border-outline-variant bg-surface-container-lowest"
+            ></div>
+          </div>
+          <!-- Hidden actual input for accessibility / functionality placeholder -->
+          <input
+            aria-label="PIN Transaksi"
+            class="opacity-0 absolute h-0 w-0"
+            id="pin-input"
+            inputmode="numeric"
+            maxlength="6"
+            type="password"
+          />
+        </div>
+        <!-- Secure Badge -->
+        <div
+          class="flex items-center justify-center gap-2 text-on-surface-variant bg-surface-container-low p-2 rounded-lg mt-stack-sm"
+        >
+          <span
+            class="material-symbols-outlined text-[16px]"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >shield_lock</span
+          >
+          <span class="font-label-sm text-label-sm"
+            >Transaksi Aman &amp; Terenkripsi</span
+          >
+        </div>
+      </div>
+      <!-- Footer Actions -->
+      <footer
+        class="p-container-margin-mobile bg-surface-container-lowest border-t border-surface-variant flex flex-col gap-stack-md"
+      >
+        <button
+          class="w-full bg-primary text-on-primary font-label-md text-label-md font-semibold py-3 px-6 rounded-full hover:bg-primary/90 hover:shadow-lg transition-all flex items-center justify-center gap-2"
+          onclick="window.location.href = 'BuktiTransfer.html'"
+          type="button"
+        >
+          <span>Konfirmasi Transfer</span>
+          <span
+            class="material-symbols-outlined"
+            style="font-variation-settings: &quot;FILL&quot; 0"
+            >arrow_forward</span
+          >
+        </button>
+        <button
+          class="w-full text-on-surface-variant font-label-md text-label-md font-semibold py-3 px-6 rounded-full hover:bg-surface-container-low transition-colors"
+          onclick="window.location.href = 'Transfer.html'"
+          type="button"
+        >
+          Batal
+        </button>
+      </footer>
+    </main>
+    <style>
+      @keyframes slideUp {
+        from {
+          transform: translateY(100%);
+          opacity: 0;
+        }
+        to {
+          transform: translateY(0);
+          opacity: 1;
+        }
+      }
+    </style>
+    <script src="app.js"></script>
+  </body>
+</html>

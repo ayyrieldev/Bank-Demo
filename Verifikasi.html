@@ -1,0 +1,409 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bank Digital Profesional - Verifikasi OTP</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-tertiary-container": "#9f7d5b",
+              "on-secondary-container": "#616363",
+              "on-primary": "#ffffff",
+              background: "#f6fafe",
+              "tertiary-fixed": "#ffdcbd",
+              "surface-container-low": "#f0f4f8",
+              "secondary-fixed": "#e2e2e2",
+              "on-secondary-fixed": "#1a1c1c",
+              "surface-tint": "#515f78",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#171c1f",
+              "on-error": "#ffffff",
+              error: "#ba1a1a",
+              "on-secondary-fixed-variant": "#454747",
+              "primary-fixed-dim": "#b9c7e4",
+              primary: "#000000",
+              "on-background": "#171c1f",
+              "tertiary-fixed-dim": "#e7bf99",
+              "on-primary-fixed-variant": "#39475f",
+              "inverse-on-surface": "#edf1f5",
+              "on-secondary": "#ffffff",
+              "on-surface-variant": "#44474d",
+              "outline-variant": "#c5c6cd",
+              "on-error-container": "#93000a",
+              "surface-variant": "#dfe3e7",
+              "on-primary-container": "#76849f",
+              "surface-dim": "#d6dade",
+              "primary-fixed": "#d6e3ff",
+              "surface-container-highest": "#dfe3e7",
+              outline: "#75777e",
+              "secondary-fixed-dim": "#c6c6c7",
+              "surface-container-high": "#e4e9ed",
+              secondary: "#5d5f5f",
+              "primary-container": "#0d1c32",
+              tertiary: "#000000",
+              surface: "#f6fafe",
+              "inverse-primary": "#b9c7e4",
+              "tertiary-container": "#2b1701",
+              "secondary-container": "#dfe0e0",
+              "on-tertiary-fixed-variant": "#5d4124",
+              "on-primary-fixed": "#0d1c32",
+              "inverse-surface": "#2c3134",
+              "error-container": "#ffdad6",
+              "on-tertiary-fixed": "#2b1701",
+              "on-tertiary": "#ffffff",
+              "surface-bright": "#f6fafe",
+              "surface-container": "#eaeef2",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-lg": "24px",
+              "section-gap": "64px",
+              "container-margin-desktop": "48px",
+              gutter: "24px",
+              base: "8px",
+              "stack-sm": "4px",
+              "stack-md": "12px",
+              "container-margin-mobile": "20px",
+            },
+            fontFamily: {
+              "display-lg": ["Inter"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "headline-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+              "headline-md": ["Inter"],
+              "label-md": ["Inter"],
+            },
+            fontSize: {
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  fontWeight: "400",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                {
+                  lineHeight: "28px",
+                  fontWeight: "400",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg-mobile": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background min-h-screen flex flex-col items-center justify-center font-body-md text-on-surface"
+  >
+    <!-- TopAppBar -->
+    <header
+      aria-label="Top Navigation"
+      class="fixed top-0 left-0 w-full z-50 bg-background flex justify-between items-center px-container-margin-mobile py-stack-md hidden md:flex"
+    >
+      <div class="flex items-center gap-2">
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-primary font-bold text-[28px]"
+          data-icon="account_balance"
+          >account_balance</span
+        >
+        <span class="font-headline-md text-headline-md font-bold text-primary"
+          >Bank Digital Profesional</span
+        >
+      </div>
+      <div
+        class="flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-full"
+      >
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-primary text-sm"
+          data-icon="lock"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >lock</span
+        >
+        <span class="font-label-sm text-label-sm text-primary"
+          >Secure Session</span
+        >
+      </div>
+    </header>
+    <!-- TopAppBar Mobile -->
+    <header
+      aria-label="Top Navigation Mobile"
+      class="fixed top-0 left-0 w-full z-50 bg-background flex justify-between items-center px-container-margin-mobile py-stack-md md:hidden"
+    >
+      <div class="flex items-center gap-2">
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-primary font-bold text-[24px]"
+          data-icon="account_balance"
+          >account_balance</span
+        >
+      </div>
+      <div
+        class="flex items-center gap-2 bg-surface-container-high px-3 py-1.5 rounded-full"
+      >
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-primary text-sm"
+          data-icon="lock"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >lock</span
+        >
+        <span class="font-label-sm text-label-sm text-primary">Aman</span>
+      </div>
+    </header>
+    <!-- Main Content Canvas -->
+    <main
+      class="w-full max-w-[480px] px-container-margin-mobile mt-section-gap md:mt-0 flex flex-col items-center z-10"
+    >
+      <!-- OTP Card -->
+      <div
+        class="bg-surface-container-lowest w-full rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] p-stack-lg border border-surface-variant flex flex-col items-center text-center"
+      >
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-primary text-[48px] mb-4"
+          data-icon="security"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >security</span
+        >
+        <h1 class="font-headline-md text-headline-md text-on-surface mb-2">
+          Verifikasi Keamanan
+        </h1>
+        <p
+          class="font-body-md text-body-md text-on-surface-variant mb-6 max-w-[320px]"
+        >
+          Masukkan kode OTP yang telah dikirim ke nomor HP terdaftar Anda:
+          <strong class="text-on-surface font-semibold"
+            >+62 812 **** 4590</strong
+          >
+        </p>
+        <!-- OTP Input Grid -->
+        <div class="flex gap-2 mb-8 w-full justify-center" id="otp-container">
+          <input
+            aria-label="Digit 1"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+          <input
+            aria-label="Digit 2"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+          <input
+            aria-label="Digit 3"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+          <input
+            aria-label="Digit 4"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+          <input
+            aria-label="Digit 5"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+          <input
+            aria-label="Digit 6"
+            class="w-12 h-14 text-center font-headline-md text-headline-md text-on-surface bg-surface border border-outline-variant rounded-lg focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-all"
+            maxlength="1"
+            type="text"
+          />
+        </div>
+        <button
+          class="w-full bg-primary text-on-primary font-label-md text-label-md py-3.5 rounded-lg hover:opacity-90 transition-opacity mb-6"
+          onclick="window.location.href = 'Dashboard.html'"
+          type="button"
+        >
+          Verifikasi Kode
+        </button>
+        <div class="flex flex-col items-center gap-2">
+          <div
+            class="flex items-center gap-1 font-body-md text-body-md text-on-surface-variant"
+          >
+            <span>Belum menerima kode?</span>
+            <button
+              class="text-primary font-semibold hover:underline disabled:opacity-50 disabled:hover:no-underline"
+              disabled=""
+              id="resend-btn"
+            >
+              Kirim Ulang OTP
+            </button>
+            <span class="text-primary font-semibold" id="timer">00:59</span>
+          </div>
+        </div>
+      </div>
+      <!-- Security Warning below card -->
+      <div
+        class="mt-6 flex items-center justify-center gap-2 text-on-surface-variant bg-surface-container-low px-4 py-2 rounded-full w-full max-w-[400px]"
+      >
+        <span
+          aria-hidden="true"
+          class="material-symbols-outlined text-[16px]"
+          data-icon="info"
+          >info</span
+        >
+        <p class="font-label-sm text-label-sm">
+          Jangan berikan kode OTP kepada siapa pun
+        </p>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full mt-auto mt-section-gap border-t border-outline-variant bg-surface-container-highest flex flex-col items-center gap-stack-md py-stack-lg px-container-margin-mobile text-center"
+    >
+      <div
+        class="font-headline-md text-headline-md font-bold text-primary mb-2 hidden md:block"
+      >
+        Bank Digital Profesional
+      </div>
+      <div
+        class="flex flex-wrap justify-center gap-4 mb-2 font-label-sm text-label-sm"
+      >
+        <a
+          class="text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary"
+          href="Login.html"
+          >Privasi</a
+        >
+        <span class="text-outline-variant hidden sm:inline">|</span>
+        <a
+          class="text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary"
+          href="Login.html"
+          >Syarat &amp; Ketentuan</a
+        >
+        <span class="text-outline-variant hidden sm:inline">|</span>
+        <a
+          class="text-on-surface-variant hover:text-primary transition-colors focus:outline-none focus:ring-2 focus:ring-primary"
+          href="Login.html"
+          >Kontak</a
+        >
+      </div>
+      <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+        © 2024 Bank Digital Profesional. Aman &amp; Terpercaya.
+      </p>
+    </footer>
+    <script>
+      // Simple OTP Input Logic
+      const inputs = document.querySelectorAll("#otp-container input");
+
+      inputs.forEach((input, index) => {
+        input.addEventListener("input", (e) => {
+          if (e.target.value.length === 1) {
+            if (index < inputs.length - 1) {
+              inputs[index + 1].focus();
+            }
+          }
+        });
+
+        input.addEventListener("keydown", (e) => {
+          if (e.key === "Backspace" && e.target.value === "") {
+            if (index > 0) {
+              inputs[index - 1].focus();
+            }
+          }
+        });
+      });
+
+      // Simple Timer Logic
+      let timeLeft = 59;
+      const timerElement = document.getElementById("timer");
+      const resendBtn = document.getElementById("resend-btn");
+
+      const countdown = setInterval(() => {
+        if (timeLeft <= 0) {
+          clearInterval(countdown);
+          timerElement.style.display = "none";
+          resendBtn.removeAttribute("disabled");
+        } else {
+          timerElement.innerText = `00:${timeLeft.toString().padStart(2, "0")}`;
+        }
+        timeLeft -= 1;
+      }, 1000);
+    </script>
+    <script src="app.js"></script>
+  </body>
+</html>

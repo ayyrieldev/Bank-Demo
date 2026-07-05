@@ -1,0 +1,294 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Bukti Transfer Berhasil - Bank Digital Profesional</title>
+    <!-- Google Fonts & Icons -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind Config -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#2b1701",
+              "surface-container-low": "#f0f4f8",
+              "surface-dim": "#d6dade",
+              "primary-fixed-dim": "#b9c7e4",
+              "primary-fixed": "#d6e3ff",
+              "on-primary-fixed-variant": "#39475f",
+              error: "#ba1a1a",
+              "secondary-fixed": "#e2e2e2",
+              primary: "#000000",
+              "tertiary-fixed": "#ffdcbd",
+              "surface-container": "#eaeef2",
+              "on-surface": "#171c1f",
+              "on-secondary": "#ffffff",
+              surface: "#f6fafe",
+              "on-tertiary-fixed-variant": "#5d4124",
+              "tertiary-fixed-dim": "#e7bf99",
+              "surface-variant": "#dfe3e7",
+              "secondary-fixed-dim": "#c6c6c7",
+              "inverse-on-surface": "#edf1f5",
+              "on-primary-fixed": "#0d1c32",
+              "on-background": "#171c1f",
+              "on-secondary-fixed-variant": "#454747",
+              "surface-container-high": "#e4e9ed",
+              "surface-bright": "#f6fafe",
+              "on-error-container": "#93000a",
+              "primary-container": "#0d1c32",
+              "on-secondary-container": "#616363",
+              secondary: "#5d5f5f",
+              "inverse-primary": "#b9c7e4",
+              "on-primary-container": "#76849f",
+              "surface-tint": "#515f78",
+              "secondary-container": "#dfe0e0",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#2b1701",
+              "on-tertiary-container": "#9f7d5b",
+              outline: "#75777e",
+              "on-surface-variant": "#44474d",
+              "on-error": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-highest": "#dfe3e7",
+              "inverse-surface": "#2c3134",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "outline-variant": "#c5c6cd",
+              "on-secondary-fixed": "#1a1c1c",
+              background: "#f6fafe",
+              tertiary: "#000000",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-md": "12px",
+              "stack-lg": "24px",
+              base: "8px",
+              "stack-sm": "4px",
+              "section-gap": "64px",
+              "container-margin-desktop": "48px",
+              "container-margin-mobile": "20px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "body-lg": ["Inter"],
+              "headline-md": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+              "body-md": ["Inter"],
+              "label-sm": ["Inter"],
+              "display-lg": ["Inter"],
+              "headline-lg": ["Inter"],
+              "label-md": ["Inter"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "headline-lg-mobile": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "label-sm": ["12px", { lineHeight: "16px", fontWeight: "600" }],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 1,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-background antialiased font-body-md flex flex-col min-h-screen"
+  >
+    <!-- Top Navigation for Context (No structural shell since this is a transactional end state) -->
+    <!-- Main Content Area - Transaction Receipt -->
+    <main
+      class="flex-grow flex flex-col justify-center px-container-margin-mobile py-section-gap relative overflow-hidden"
+    >
+      <!-- Subtle Success Background Glow -->
+      <div
+        class="absolute inset-0 z-0 pointer-events-none flex justify-center items-center"
+      >
+        <div
+          class="w-[80vw] h-[80vw] max-w-[400px] max-h-[400px] bg-primary-fixed opacity-30 rounded-full blur-[80px]"
+        ></div>
+      </div>
+      <div
+        class="z-10 relative bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/30 p-stack-lg max-w-md w-full mx-auto"
+      >
+        <!-- Success Header -->
+        <div
+          class="flex flex-col items-center text-center mb-stack-lg animate-fade-in-up"
+        >
+          <div
+            class="w-16 h-16 rounded-full bg-primary-fixed text-primary flex items-center justify-center mb-stack-md shadow-[0_0_20px_rgba(214,227,255,0.8)]"
+          >
+            <span
+              class="material-symbols-outlined text-headline-lg-mobile"
+              style="font-variation-settings: &quot;FILL&quot; 1"
+              >check_circle</span
+            >
+          </div>
+          <h1
+            class="font-headline-lg-mobile text-headline-lg-mobile text-primary"
+          >
+            Transfer Berhasil
+          </h1>
+          <p
+            class="font-body-md text-body-md text-on-surface-variant mt-stack-sm"
+          >
+            24 Okt 2024, 14:30 WIB
+          </p>
+        </div>
+        <!-- Amount Display -->
+        <div
+          class="text-center mb-stack-lg py-stack-md bg-surface-container-low rounded-lg"
+        >
+          <p class="font-label-md text-label-md text-on-surface-variant mb-1">
+            Total Transfer
+          </p>
+          <p class="font-display-lg text-display-lg text-on-surface">
+            Rp 500.000
+          </p>
+        </div>
+        <hr class="border-outline-variant/50 mb-stack-lg" />
+        <!-- Transaction Details -->
+        <div class="space-y-stack-md mb-stack-lg">
+          <div class="flex justify-between items-center">
+            <span class="font-body-md text-body-md text-on-surface-variant"
+              >No. Referensi</span
+            >
+            <span class="font-label-md text-label-md text-on-surface"
+              >TRX-987654321</span
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-body-md text-body-md text-on-surface-variant"
+              >Penerima</span
+            >
+            <span class="font-label-md text-label-md text-on-surface"
+              >Budi Santoso</span
+            >
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="font-body-md text-body-md text-on-surface-variant"
+              >Nominal</span
+            >
+            <span class="font-label-md text-label-md text-on-surface"
+              >Rp 500.000</span
+            >
+          </div>
+        </div>
+        <!-- Action Buttons Grid -->
+        <div class="grid grid-cols-2 gap-stack-md mt-stack-lg">
+          <button
+            class="flex flex-col items-center justify-center p-stack-md rounded-lg border border-outline-variant hover:bg-surface-container transition-colors text-primary"
+          >
+            <span class="material-symbols-outlined mb-2">download</span>
+            <span class="font-label-sm text-label-sm">Unduh Bukti</span>
+          </button>
+          <button
+            class="flex flex-col items-center justify-center p-stack-md rounded-lg border border-outline-variant hover:bg-surface-container transition-colors text-primary"
+          >
+            <span class="material-symbols-outlined mb-2">share</span>
+            <span class="font-label-sm text-label-sm">Bagikan</span>
+          </button>
+          <button
+            class="col-span-2 py-stack-md bg-surface-container text-on-surface font-label-md text-label-md rounded-lg hover:bg-surface-variant transition-colors flex justify-center items-center gap-2"
+            onclick="window.location.href = 'Transfer.html'"
+            type="button"
+          >
+            <span class="material-symbols-outlined" style="font-size: 18px"
+              >sync_alt</span
+            >
+            Transfer Lagi
+          </button>
+          <button
+            class="col-span-2 py-stack-md bg-primary text-on-primary font-label-md text-label-md rounded-lg shadow-md hover:bg-on-surface transition-colors flex justify-center items-center"
+            onclick="window.location.href = 'Dashboard.html'"
+            type="button"
+          >
+            Kembali ke Dashboard
+          </button>
+        </div>
+      </div>
+    </main>
+    <style>
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-in-up {
+        animation: fadeInUp 0.5s ease-out forwards;
+      }
+    </style>
+    <script src="app.js"></script>
+  </body>
+</html>

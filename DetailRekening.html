@@ -1,0 +1,665 @@
+<!doctype html>
+
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Detail Rekening - Bank Digital Profesional</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#1a1c1c",
+              "on-primary": "#ffffff",
+              "surface-dim": "#d6dade",
+              "surface-tint": "#515f78",
+              "primary-fixed-dim": "#b9c7e4",
+              "on-surface-variant": "#44474d",
+              "on-tertiary": "#ffffff",
+              "inverse-primary": "#b9c7e4",
+              tertiary: "#000000",
+              "on-primary-fixed-variant": "#39475f",
+              "surface-container-low": "#f0f4f8",
+              "on-error-container": "#93000a",
+              error: "#ba1a1a",
+              "on-secondary-container": "#616363",
+              surface: "#f6fafe",
+              "secondary-fixed-dim": "#c6c6c7",
+              "tertiary-fixed": "#ffdcbd",
+              "primary-fixed": "#d6e3ff",
+              background: "#f6fafe",
+              "surface-variant": "#dfe3e7",
+              "on-tertiary-fixed-variant": "#5d4124",
+              outline: "#75777e",
+              "secondary-container": "#dfe0e0",
+              "surface-container-lowest": "#ffffff",
+              "primary-container": "#0d1c32",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#f6fafe",
+              secondary: "#5d5f5f",
+              "inverse-surface": "#2c3134",
+              "on-primary-fixed": "#0d1c32",
+              "secondary-fixed": "#e2e2e2",
+              "on-error": "#ffffff",
+              "surface-container-high": "#e4e9ed",
+              "on-tertiary-fixed": "#2b1701",
+              "on-primary-container": "#76849f",
+              primary: "#000000",
+              "inverse-on-surface": "#edf1f5",
+              "tertiary-fixed-dim": "#e7bf99",
+              "surface-container": "#eaeef2",
+              "on-background": "#171c1f",
+              "on-surface": "#171c1f",
+              "surface-container-highest": "#dfe3e7",
+              "on-tertiary-container": "#9f7d5b",
+              "on-secondary-fixed-variant": "#454747",
+              "error-container": "#ffdad6",
+              "tertiary-container": "#2b1701",
+              "outline-variant": "#c5c6cd",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "stack-lg": "24px",
+              "container-margin-mobile": "20px",
+              base: "8px",
+              "stack-md": "12px",
+              "section-gap": "64px",
+              "stack-sm": "4px",
+              gutter: "24px",
+              "container-margin-desktop": "48px",
+            },
+            fontFamily: {
+              "headline-md": ["Inter"],
+              "display-lg": ["Inter"],
+              "headline-lg": ["Inter"],
+              "label-md": ["Inter"],
+              "body-md": ["Inter"],
+              "body-lg": ["Inter"],
+              "label-sm": ["Inter"],
+              "headline-lg-mobile": ["Inter"],
+            },
+            fontSize: {
+              "headline-md": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  fontWeight: "600",
+                },
+              ],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                {
+                  lineHeight: "40px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "600",
+                },
+              ],
+              "label-md": [
+                "14px",
+                {
+                  lineHeight: "20px",
+                  letterSpacing: "0.01em",
+                  fontWeight: "500",
+                },
+              ],
+              "body-md": [
+                "16px",
+                {
+                  lineHeight: "24px",
+                  fontWeight: "400",
+                },
+              ],
+              "body-lg": [
+                "18px",
+                {
+                  lineHeight: "28px",
+                  fontWeight: "400",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg-mobile": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  fontWeight: "600",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 400,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background min-h-screen text-on-surface pb-24 relative overflow-x-hidden"
+  >
+    <!-- Ambient Gradient Background -->
+    <div
+      class="fixed top-0 left-0 w-full h-96 bg-gradient-to-b from-primary-fixed/20 to-transparent -z-10 pointer-events-none"
+    ></div>
+    <div
+      class="fixed -top-32 -right-32 w-96 h-96 bg-[#ffdcbd]/20 rounded-full blur-[100px] -z-10 pointer-events-none"
+    ></div>
+    <!-- Content Canvas -->
+    <main class="max-w-7xl mx-auto md:px-container-margin-desktop md:pt-12">
+      <!-- TopAppBar Context (Mobile Header Equivalent) -->
+      <header
+        class="flex flex-col gap-1 px-container-margin-mobile pt-stack-lg pb-stack-md md:hidden"
+      >
+        <div class="flex items-center gap-stack-md">
+          <button
+            aria-label="Kembali ke Dashboard"
+            class="p-2 -ml-2 rounded-full hover:bg-surface-container transition-colors text-on-surface flex items-center justify-center group"
+            onclick="window.location.href = 'Dashboard.html'"
+            type="button"
+          >
+            <span
+              class="material-symbols-outlined text-2xl group-active:scale-90 transition-transform"
+              >arrow_back</span
+            >
+          </button>
+          <h1 class="font-headline-md text-headline-md text-on-surface">
+            Detail Rekening
+          </h1>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant ml-10">
+          Informasi lengkap rekening dan aktivitas transaksi Anda.
+        </p>
+      </header>
+      <!-- Desktop Header Context -->
+      <header class="hidden md:flex flex-col gap-2 mb-stack-lg">
+        <div class="flex items-center gap-stack-md">
+          <button
+            aria-label="Kembali ke Dashboard"
+            class="p-2 -ml-2 rounded-full hover:bg-surface-container transition-colors text-on-surface flex items-center justify-center group"
+            onclick="window.location.href = 'Dashboard.html'"
+            type="button"
+          >
+            <span
+              class="material-symbols-outlined text-2xl group-active:scale-90 transition-transform"
+              >arrow_back</span
+            >
+          </button>
+          <h1 class="font-display-lg text-display-lg text-on-surface">
+            Detail Rekening
+          </h1>
+        </div>
+        <p class="font-body-lg text-body-lg text-on-surface-variant ml-12">
+          Informasi lengkap rekening dan aktivitas transaksi Anda.
+        </p>
+      </header>
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-gutter px-container-margin-mobile md:px-0"
+      >
+        <!-- Left Column: Account Info & Actions (Spans 4 cols on large screens) -->
+        <div class="lg:col-span-4 flex flex-col gap-stack-lg">
+          <!-- Account Info Card (Glass/Modern Tonal) -->
+          <div
+            class="bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] border border-outline-variant/30 overflow-hidden relative"
+          >
+            <!-- Premium Gold/Navy Accent Header -->
+            <div
+              class="h-2 w-full bg-gradient-to-r from-primary to-[#9f7d5b]"
+            ></div>
+            <div class="p-stack-lg flex flex-col gap-stack-lg relative z-10">
+              <!-- Saldo Section -->
+              <div
+                class="flex flex-col gap-stack-sm pb-stack-lg border-b border-outline-variant/30"
+              >
+                <span
+                  class="font-label-md text-label-md text-on-surface-variant"
+                  >Saldo Tersedia</span
+                >
+                <div
+                  class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary"
+                >
+                  Rp 12.500.000
+                </div>
+                <div class="flex justify-between items-center mt-2">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Saldo Tertahan</span
+                  >
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-medium"
+                    >Rp 0</span
+                  >
+                </div>
+              </div>
+              <!-- Details Grid -->
+              <div class="grid grid-cols-2 gap-y-stack-md gap-x-4">
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Jenis Rekening</span
+                  >
+                  <span class="font-label-md text-label-md text-on-surface"
+                    >Tabungan Digital</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Nomor Rekening</span
+                  >
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="font-label-md text-label-md text-on-surface tracking-wide"
+                      >1234 5678 9012</span
+                    >
+                    <button
+                      class="text-primary hover:bg-surface-container p-1 rounded transition-colors"
+                      title="Salin"
+                    >
+                      <span
+                        class="material-symbols-outlined"
+                        style="font-size: 16px"
+                        >content_copy</span
+                      >
+                    </button>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Nama Pemilik</span
+                  >
+                  <span class="font-label-md text-label-md text-on-surface"
+                    >Ayyriel</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Status</span
+                  >
+                  <div class="flex items-center gap-1.5">
+                    <div class="w-2 h-2 rounded-full bg-[#10b981]"></div>
+                    <span class="font-label-md text-label-md text-on-surface"
+                      >Aktif</span
+                    >
+                  </div>
+                </div>
+                <div class="flex flex-col gap-1 col-span-2">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Cabang Pendaftar</span
+                  >
+                  <span class="font-label-md text-label-md text-on-surface"
+                    >Bank Digital Profesional Yogyakarta</span
+                  >
+                </div>
+                <div class="flex flex-col gap-1 col-span-2">
+                  <span
+                    class="font-label-sm text-label-sm text-on-surface-variant"
+                    >Tanggal Pembukaan</span
+                  >
+                  <span class="font-label-md text-label-md text-on-surface"
+                    >12 Januari 2024</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Export Actions -->
+          <div class="flex flex-col md:flex-row gap-stack-md">
+            <button
+              class="flex-1 flex items-center justify-center gap-2 py-3 px-4 border border-primary text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container transition-colors group"
+            >
+              <span
+                class="material-symbols-outlined text-lg group-hover:-translate-y-0.5 transition-transform"
+                >picture_as_pdf</span
+              >
+              Unduh PDF
+            </button>
+            <button
+              class="flex-1 flex items-center justify-center gap-2 py-3 px-4 border border-primary text-primary font-label-md text-label-md rounded-lg hover:bg-surface-container transition-colors group"
+            >
+              <span
+                class="material-symbols-outlined text-lg group-hover:-translate-y-0.5 transition-transform"
+                >table_view</span
+              >
+              Unduh Excel
+            </button>
+          </div>
+        </div>
+        <!-- Right Column: Transaction History (Spans 8 cols on large screens) -->
+        <div
+          class="lg:col-span-8 flex flex-col gap-stack-md mt-stack-lg lg:mt-0"
+        >
+          <!-- History Header & Filters -->
+          <div
+            class="flex flex-col gap-stack-md sticky top-0 bg-background/90 backdrop-blur-md py-4 z-20"
+          >
+            <h2 class="font-headline-md text-headline-md text-on-surface">
+              Riwayat Transaksi
+            </h2>
+            <div
+              class="flex flex-wrap items-center gap-stack-sm md:gap-stack-md"
+            >
+              <!-- Chips -->
+              <div
+                class="flex gap-2 overflow-x-auto pb-2 scrollbar-hide shrink-0"
+              >
+                <button
+                  class="px-4 py-1.5 rounded-full bg-primary-container text-on-primary-container font-label-md text-label-md whitespace-nowrap hover:bg-primary-container/80 transition-colors"
+                >
+                  Semua
+                </button>
+                <button
+                  class="px-4 py-1.5 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md whitespace-nowrap hover:bg-surface-container transition-colors"
+                >
+                  Masuk
+                </button>
+                <button
+                  class="px-4 py-1.5 rounded-full border border-outline-variant text-on-surface-variant font-label-md text-label-md whitespace-nowrap hover:bg-surface-container transition-colors"
+                >
+                  Keluar
+                </button>
+              </div>
+              <div
+                class="h-6 w-px bg-outline-variant/50 hidden md:block mx-2"
+              ></div>
+              <!-- Date & Search -->
+              <div class="flex flex-1 items-center gap-2 min-w-[280px]">
+                <div class="relative flex-1 group">
+                  <span
+                    class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant z-10"
+                    >search</span
+                  >
+                  <input
+                    class="w-full pl-10 pr-4 py-2 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/10 transition-shadow"
+                    placeholder="Cari transaksi..."
+                    type="text"
+                  />
+                </div>
+                <button
+                  class="p-2 border border-outline-variant rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors"
+                  title="Filter Tanggal"
+                >
+                  <span class="material-symbols-outlined">calendar_today</span>
+                </button>
+                <button
+                  class="p-2 text-on-surface-variant hover:bg-surface-container rounded-lg transition-colors"
+                  title="Reset Filter"
+                >
+                  <span class="material-symbols-outlined">restart_alt</span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- Transaction List -->
+          <div
+            class="flex flex-col bg-surface-container-lowest rounded-xl shadow-[0px_4px_20px_rgba(10,25,47,0.05)] border border-outline-variant/30"
+          >
+            <!-- Item 1 -->
+            <div
+              class="flex items-center justify-between p-4 hover:bg-surface-container transition-colors cursor-pointer border-b border-outline-variant/20 group"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 group-hover:scale-105 transition-transform"
+                >
+                  <span class="material-symbols-outlined">arrow_downward</span>
+                </div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-semibold"
+                    >Transfer masuk dari Budi</span
+                  >
+                  <span
+                    class="font-body-sm text-label-sm text-on-surface-variant font-normal"
+                    >Hari ini 14:30</span
+                  >
+                </div>
+              </div>
+              <div
+                class="font-label-md text-label-md font-semibold text-[#10b981]"
+              >
+                +Rp 500.000
+              </div>
+            </div>
+            <!-- Item 2 -->
+            <div
+              class="flex items-center justify-between p-4 hover:bg-surface-container transition-colors cursor-pointer border-b border-outline-variant/20 group"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container shrink-0 group-hover:scale-105 transition-transform"
+                >
+                  <span class="material-symbols-outlined">payments</span>
+                </div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-semibold"
+                    >Pembayaran listrik</span
+                  >
+                  <span
+                    class="font-body-sm text-label-sm text-on-surface-variant font-normal"
+                    >Kemarin 09:15</span
+                  >
+                </div>
+              </div>
+              <div class="font-label-md text-label-md font-semibold text-error">
+                -Rp 250.000
+              </div>
+            </div>
+            <!-- Item 3 -->
+            <div
+              class="flex items-center justify-between p-4 hover:bg-surface-container transition-colors cursor-pointer border-b border-outline-variant/20 group"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container shrink-0 group-hover:scale-105 transition-transform"
+                >
+                  <span class="material-symbols-outlined"
+                    >account_balance_wallet</span
+                  >
+                </div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-semibold"
+                    >Top Up E-Wallet</span
+                  >
+                  <span
+                    class="font-body-sm text-label-sm text-on-surface-variant font-normal"
+                    >20 Okt 2024</span
+                  >
+                </div>
+              </div>
+              <div class="font-label-md text-label-md font-semibold text-error">
+                -Rp 100.000
+              </div>
+            </div>
+            <!-- Item 4 -->
+            <div
+              class="flex items-center justify-between p-4 hover:bg-surface-container transition-colors cursor-pointer border-b border-outline-variant/20 group"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-error-container flex items-center justify-center text-on-error-container shrink-0 group-hover:scale-105 transition-transform"
+                >
+                  <span class="material-symbols-outlined">arrow_upward</span>
+                </div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-semibold"
+                    >Transfer ke Andi</span
+                  >
+                  <span
+                    class="font-body-sm text-label-sm text-on-surface-variant font-normal"
+                    >18 Okt 2024</span
+                  >
+                </div>
+              </div>
+              <div class="font-label-md text-label-md font-semibold text-error">
+                -Rp 300.000
+              </div>
+            </div>
+            <!-- Item 5 -->
+            <div
+              class="flex items-center justify-between p-4 hover:bg-surface-container transition-colors cursor-pointer group rounded-b-xl"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary shrink-0 group-hover:scale-105 transition-transform"
+                >
+                  <span class="material-symbols-outlined">monetization_on</span>
+                </div>
+                <div class="flex flex-col">
+                  <span
+                    class="font-label-md text-label-md text-on-surface font-semibold"
+                    >Setoran tunai</span
+                  >
+                  <span
+                    class="font-body-sm text-label-sm text-on-surface-variant font-normal"
+                    >15 Okt 2024</span
+                  >
+                </div>
+              </div>
+              <div
+                class="font-label-md text-label-md font-semibold text-[#10b981]"
+              >
+                +Rp 1.000.000
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center mt-4">
+            <button
+              class="text-primary font-label-md text-label-md hover:underline hover:text-primary-container transition-colors flex items-center gap-1"
+            >
+              Muat Lebih Banyak
+              <span class="material-symbols-outlined" style="font-size: 16px"
+                >expand_more</span
+              >
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- BottomNavBar (Visible only on mobile/md:hidden) -->
+    <nav
+      class="md:hidden bg-surface-container-lowest text-primary font-label-sm text-label-sm docked full-width bottom-0 rounded-t-xl shadow-[0px_-4px_20px_rgba(10,25,47,0.05)] shadow-lg fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-3"
+    >
+      <!-- Dashboard / Home -->
+      <button
+        class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-transform duration-150 group"
+        onclick="window.location.href = 'Dashboard.html'"
+        type="button"
+      >
+        <span class="material-symbols-outlined group-active:scale-90"
+          >home</span
+        >
+        <span class="mt-1">Home</span>
+      </button>
+      <!-- Transfer -->
+      <button
+        class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-transform duration-150 group"
+        onclick="window.location.href = 'Transfer.html'"
+        type="button"
+      >
+        <span class="material-symbols-outlined group-active:scale-90"
+          >sync_alt</span
+        >
+        <span class="mt-1">Transfer</span>
+      </button>
+      <!-- Bayar -->
+      <button
+        class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-transform duration-150 group"
+        onclick="window.location.href = 'FiturBayar.html'"
+        type="button"
+      >
+        <span class="material-symbols-outlined group-active:scale-90"
+          >payments</span
+        >
+        <span class="mt-1">Bayar</span>
+      </button>
+      <!-- Kartu -->
+      <button
+        class="flex flex-col items-center justify-center text-on-secondary-container hover:text-primary transition-transform duration-150 group"
+        onclick="window.location.href = 'DetailRekening.html'"
+        type="button"
+      >
+        <span class="material-symbols-outlined group-active:scale-90"
+          >credit_card</span
+        >
+        <span class="mt-1">Kartu</span>
+      </button>
+      <!-- Profil (Active Intent - User is viewing their own account details) -->
+      <button
+        class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-3 py-1 transition-transform duration-150 active:scale-90 group"
+        onclick="window.location.href = 'DetailRekening.html'"
+        type="button"
+      >
+        <span
+          class="material-symbols-outlined"
+          style="font-variation-settings: &quot;FILL&quot; 1"
+          >person</span
+        >
+        <span class="mt-1">Profil</span>
+      </button>
+    </nav>
+    <style>
+      /* Hide scrollbar for chip filter container */
+      .scrollbar-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .scrollbar-hide {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+    </style>
+    <script src="app.js"></script>
+  </body>
+</html>
